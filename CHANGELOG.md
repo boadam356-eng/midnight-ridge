@@ -4,3 +4,4 @@
 - 2026-01-14: fix nonce handling in mint
 - 2026-01-15: configure hardhat network
 - 2026-01-15: add security notes
+- 2026-01-15: style landing page
