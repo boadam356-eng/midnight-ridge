@@ -6,3 +6,4 @@
 - 2026-01-15: add security notes
 - 2026-01-15: style landing page
 - 2026-01-16: add CI workflow
+- 2026-01-16: style landing page
