@@ -9,3 +9,4 @@
 - 2026-01-16: style landing page
 - 2026-01-16: bump dependency versions
 - 2026-01-22: tweak gas limits in config
+- 2026-01-22: add CI workflow
