@@ -11,3 +11,4 @@
 - 2026-01-22: tweak gas limits in config
 - 2026-01-22: add CI workflow
 - 2026-01-25: clean up unused imports
+- 2026-01-25: fix royalty calculation
